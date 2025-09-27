@@ -1,0 +1,129 @@
+{
+  "random_forest_accuracy": 0.105,
+  "xgboost_accuracy": 0.125,
+  "best_model": "XGBoost",
+  "feature_importance_rf": [
+    {
+      "feature": "Horizontal_Distance_To_Hydrology",
+      "importance": 0.0880410823322998
+    },
+    {
+      "feature": "Vertical_Distance_To_Hydrology",
+      "importance": 0.0866392060093517
+    },
+    {
+      "feature": "Aspect",
+      "importance": 0.08658046392576954
+    },
+    {
+      "feature": "Elevation",
+      "importance": 0.08581024393901268
+    },
+    {
+      "feature": "Hillshade_Noon",
+      "importance": 0.08569381336720497
+    },
+    {
+      "feature": "Hillshade_9am",
+      "importance": 0.08522323280118049
+    },
+    {
+      "feature": "Hillshade_3pm",
+      "importance": 0.08184946541976444
+    },
+    {
+      "feature": "Slope",
+      "importance": 0.07711161915011161
+    },
+    {
+      "feature": "Wilderness_Area_1",
+      "importance": 0.016423209192446865
+    },
+    {
+      "feature": "Wilderness_Area_3",
+      "importance": 0.016321678835043943
+    },
+    {
+      "feature": "Wilderness_Area_4",
+      "importance": 0.014545946959098988
+    },
+    {
+      "feature": "Wilderness_Area_2",
+      "importance": 0.013801652189959247
+    },
+    {
+      "feature": "Soil_Type_30",
+      "importance": 0.008595514808310917
+    },
+    {
+      "feature": "Soil_Type_38",
+      "importance": 0.008545593947004796
+    },
+    {
+      "feature": "Soil_Type_9",
+      "importance": 0.00837627768846481
+    }
+  ],
+  "feature_importance_xgb": [
+    {
+      "feature": "Soil_Type_27",
+      "importance": 0.04071255028247833
+    },
+    {
+      "feature": "Soil_Type_16",
+      "importance": 0.03325774893164635
+    },
+    {
+      "feature": "Soil_Type_40",
+      "importance": 0.032587043941020966
+    },
+    {
+      "feature": "Soil_Type_20",
+      "importance": 0.030950283631682396
+    },
+    {
+      "feature": "Soil_Type_8",
+      "importance": 0.030653346329927444
+    },
+    {
+      "feature": "Soil_Type_32",
+      "importance": 0.028656497597694397
+    },
+    {
+      "feature": "Soil_Type_10",
+      "importance": 0.028190631419420242
+    },
+    {
+      "feature": "Soil_Type_18",
+      "importance": 0.02797185815870762
+    },
+    {
+      "feature": "Soil_Type_5",
+      "importance": 0.026130080223083496
+    },
+    {
+      "feature": "Soil_Type_11",
+      "importance": 0.024791579693555832
+    },
+    {
+      "feature": "Soil_Type_36",
+      "importance": 0.02464192360639572
+    },
+    {
+      "feature": "Soil_Type_37",
+      "importance": 0.024444006383419037
+    },
+    {
+      "feature": "Soil_Type_14",
+      "importance": 0.023885255679488182
+    },
+    {
+      "feature": "Soil_Type_19",
+      "importance": 0.0229784082621336
+    },
+    {
+      "feature": "Soil_Type_31",
+      "importance": 0.022487355396151543
+    }
+  ]
+}
